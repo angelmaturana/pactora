@@ -1,15 +1,8 @@
 <div align="center">
 
-<img src="readme-logo.svg" alt="pactora" width="560">
+<img src="docs/img/pactora-hero.svg" alt="pactora: infraestructura de ingeniería de software autónoma y verificable" width="100%">
 
-**Infraestructura de ingeniería de software autónoma y verificable: agentes de IA que trabajan sobre repositorios existentes dentro de un contrato, con permisos controlados, ejecución aislada, verificación independiente y evidencias.**
-
-[![Status: specification](https://img.shields.io/badge/status-specification-8957e5)](#estado)
-[![Constitution v1.1](https://img.shields.io/badge/constitution-v1.1-blue)](docs/constitucion/PACTORA_CONSTITUCION_ARQUITECTONICA_V1_1.md)
-[![Local-first](https://img.shields.io/badge/local--first-cloud--optional-2ea44f)](#despliegue-y-modelos)
-[![Models: local, BYOK, managed](https://img.shields.io/badge/models-local%20%7C%20BYOK%20%7C%20managed-00b8d9)](#despliegue-y-modelos)
-[![Interfaces: desktop, CLI, API](https://img.shields.io/badge/interfaces-desktop%20%7C%20CLI%20%7C%20API-ff9e22)](#interfaces)
-[![License: pending](https://img.shields.io/badge/license-pending-lightgrey)](#licencia)
+<sub><code>fase: especificación</code> · <code>constitución v1.1</code> · <code>local-first</code> · <code>licencia: pendiente</code></sub>
 
 </div>
 
@@ -31,28 +24,9 @@ Fase de especificación. Todavía no hay código: el repositorio contiene la doc
 
 Cada solicitud se convierte en una tarea que recorre el mismo flujo. Ningún paso sensible ocurre sin autorización, y la integración en el repositorio de destino es siempre una operación aparte.
 
-```mermaid
-flowchart LR
-    A[Proyecto] --> B[Solicitud]
-    B --> C[Task Contract]
-    C --> D[Plan y criterios]
-    D --> E{Autorización}
-    E -->|aprobado| F[Sandbox]
-    F --> G[Verificación]
-    G -->|falla| F
-    G --> H[Evidencias]
-    H --> I{Revisión}
-    I -->|acepta| J[Integración]
-    I -->|cambios| C
+<img src="docs/img/flujo.svg" alt="Flujo de una tarea en ocho pasos, del proyecto a la integración autorizada" width="100%">
 
-    classDef default fill:#ffffff,stroke:#8c959f,color:#1f2328
-    classDef gate fill:#fff4e5,stroke:#ff9e22,color:#1f2328
-    classDef run fill:#ffeef0,stroke:#ff6b6b,color:#1f2328
-    classDef ok fill:#e6ffed,stroke:#2ea44f,color:#1f2328
-    class E,I gate
-    class F run
-    class G,H ok
-```
+<sub>Los pasos en ámbar requieren una decisión humana o una operación separada. Si la verificación falla, se abre una nueva ejecución y la anterior se conserva.</sub>
 
 El agente puede decidir cómo resolver la tarea dentro de los límites concedidos, pero no puede ampliar su alcance ni sus permisos, aprobar sus propias operaciones sensibles, retirar criterios de verificación ni integrar cambios por su cuenta.
 
@@ -60,81 +34,15 @@ El agente puede decidir cómo resolver la tarea dentro de los límites concedido
 
 Tres interfaces sobre un único núcleo. Los planos son una separación lógica, no microservicios.
 
-```mermaid
-flowchart TB
-    subgraph EXP[Experience Layer]
-        direction LR
-        DESK[Desktop] ~~~ CLI[CLI] ~~~ API[Public API]
-    end
-    subgraph CP[Control Plane]
-        direction LR
-        TASK[Tasks y contratos] ~~~ PI[Project Intelligence] ~~~ POL[Policy Engine] ~~~ WF[Workflow Runtime]
-    end
-    subgraph AI[AI Runtime]
-        direction LR
-        LOC[Modelos locales] ~~~ BYOK[BYOK] ~~~ MGD[Gestionados] ~~~ RT[Model routing]
-    end
-    subgraph EP[Execution Plane]
-        direction LR
-        RUN[Runners] ~~~ SBX[Sandbox] ~~~ TB[Tool Broker] ~~~ CHK[Checkpoints]
-    end
-    subgraph VP[Verification Plane]
-        direction LR
-        ST[Análisis estático] ~~~ TS[Pruebas] ~~~ SEC[Seguridad] ~~~ PRF[Perfiles]
-    end
-    subgraph DP[Data & Evidence Plane]
-        direction LR
-        SS[(State Store)] ~~~ JR[(Journal)] ~~~ OB[(Outbox)] ~~~ AS[(Artifacts)]
-    end
+<img src="docs/img/arquitectura.svg" alt="Arquitectura lógica en seis planos" width="100%">
 
-    EXP --> CP
-    CP <--> AI
-    CP -->|operaciones autorizadas| EP
-    EP -->|resultados| VP
-    CP -.-> DP
-    EP -.-> DP
-    VP -.-> DP
-
-    classDef default fill:#ffffff,stroke:#8c959f,color:#1f2328
-    style EXP fill:#f6f8fa,stroke:#00b8d9,color:#1f2328
-    style CP fill:#f6f8fa,stroke:#8957e5,color:#1f2328
-    style AI fill:#f6f8fa,stroke:#ff9e22,color:#1f2328
-    style EP fill:#f6f8fa,stroke:#ff6b6b,color:#1f2328
-    style VP fill:#f6f8fa,stroke:#2ea44f,color:#1f2328
-    style DP fill:#f6f8fa,stroke:#57606a,color:#1f2328
-```
-
-El Control Plane coordina. El Execution Plane ejecuta. El Policy Engine autoriza. El Verification Engine comprueba. Evidence & Audit conserva la trazabilidad. El agente no puede saltarse esas fronteras invocando directamente el host o una herramienta no intermediada.
+El agente no puede saltarse esas fronteras invocando directamente el host o una herramienta no intermediada.
 
 ### Separación de confianza
 
-Ningún componente controla por sí solo la propuesta, la autorización, la ejecución y la certificación de una acción.
+El modelo genera propuestas; el resto de piezas deciden qué se hace con ellas.
 
-```mermaid
-sequenceDiagram
-    actor Dev as Desarrollador
-    participant Ag as Agente
-    participant Pol as Policy Engine
-    participant TB as Tool Broker
-    participant Sbx as Sandbox
-    participant Ver as Verificador
-
-    Dev->>Ag: Task Contract aprobado
-    loop cada operación
-        Ag->>TB: solicita operación
-        TB->>Pol: ¿permitida?
-        alt R0-R1
-            Pol-->>TB: autorizada
-            TB->>Sbx: ejecuta
-        else R2-R3
-            Pol-->>Dev: pide aprobación
-        else R4
-            Pol-->>TB: denegada
-        end
-    end
-    Ag->>Ver: implementación terminada
-    Ver-->>Dev: informe de verificación y evidencias
-```
+<img src="docs/img/confianza.svg" alt="Separación de confianza entre agente, política, ejecución y verificación" width="100%">
 
 ## Conceptos clave
 
@@ -153,13 +61,7 @@ El resto de términos está en el [glosario](docs/glosario.md).
 
 Mínimo privilegio, denegación por defecto y permisos temporales. El riesgo se evalúa por impacto, reversibilidad, alcance, privilegios, exposición de datos y efectos externos, no por el nombre del comando. Una operación que no se puede clasificar se detiene.
 
-| Nivel | Significado | Tratamiento |
-|---|---|---|
-| `R0` | Lectura y análisis sin efectos | Automático dentro del alcance |
-| `R1` | Cambio aislado y reversible en el workspace | Automático dentro del contrato |
-| `R2` | Riesgo moderado o exposición adicional | Según política |
-| `R3` | Efectos externos o difícil reversión | Aprobación explícita |
-| `R4` | Riesgo crítico para datos, infraestructura o seguridad | Bloqueado para el agente |
+<img src="docs/img/riesgo.svg" alt="Niveles de riesgo R0 a R4 y su tratamiento" width="100%">
 
 ## Verificación
 

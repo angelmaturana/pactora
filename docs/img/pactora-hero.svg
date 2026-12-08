@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="pactora: infraestructura de ingeniería de software autónoma y verificable">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#8B95A7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#5B6476" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="880" height="260" rx="14" fill="#0B0F17"/>
+<path d="M300,78 h44 l16,16 v60 a6,6 0 0 1 -6,6 h-54 a6,6 0 0 1 -6,-6 v-70 a6,6 0 0 1 6,-6 z" fill="none" stroke="#E6EAF0" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M344,78 v12 a4,4 0 0 0 4,4 h12" fill="none" stroke="#E6EAF0" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="308" y1="108" x2="342" y2="108" stroke="#8B95A7" stroke-width="2" stroke-linecap="round"/>
+<line x1="308" y1="120" x2="348" y2="120" stroke="#8B95A7" stroke-width="2" stroke-linecap="round"/>
+<line x1="308" y1="132" x2="334" y2="132" stroke="#8B95A7" stroke-width="2" stroke-linecap="round"/>
+<circle cx="352" cy="152" r="15" fill="#0B0F17" stroke="#5EE08F" stroke-width="2.2"/>
+<path d="M346,152 l4,4.5 l8,-9" fill="none" stroke="#5EE08F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="390" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="300" fill="#E6EAF0" text-anchor="start" letter-spacing="-1">pactora</text>
+<text x="440.0" y="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#8B95A7" text-anchor="middle">Infraestructura de ingeniería de software autónoma y verificable</text>
+<rect x="197.8" y="222" width="82.8" height="22" rx="11" fill="none" stroke="#F5B94A" stroke-opacity="0.55"/>
+<text x="239.2" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#F5B94A" text-anchor="middle">contrato</text>
+<rect x="290.6" y="222" width="82.8" height="22" rx="11" fill="none" stroke="#B79CFF" stroke-opacity="0.55"/>
+<text x="332.0" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#B79CFF" text-anchor="middle">política</text>
+<rect x="383.4" y="222" width="75.2" height="22" rx="11" fill="none" stroke="#F2706B" stroke-opacity="0.55"/>
+<text x="421.0" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#F2706B" text-anchor="middle">sandbox</text>
+<rect x="468.6" y="222" width="113.2" height="22" rx="11" fill="none" stroke="#5EE08F" stroke-opacity="0.55"/>
+<text x="525.2" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#5EE08F" text-anchor="middle">verificación</text>
+<rect x="591.8" y="222" width="90.4" height="22" rx="11" fill="none" stroke="#7C9CFF" stroke-opacity="0.55"/>
+<text x="637.0" y="237" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#7C9CFF" text-anchor="middle">evidencia</text>
+</svg>

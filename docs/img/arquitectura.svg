@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 544" width="880" height="544" role="img" aria-label="Arquitectura lógica en seis planos, del Experience Layer al Data &amp; Evidence Plane">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#8B95A7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#5B6476" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="880" height="544" rx="14" fill="#0B0F17"/>
+<text x="32" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" fill="#8B95A7" text-anchor="start" letter-spacing="1.5">ARQUITECTURA LÓGICA</text>
+<rect x="32" y="60" width="4" height="52" rx="2" fill="#7C9CFF"/>
+<text x="48" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">Experience</text>
+<rect x="200.0" y="60" width="209.3" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="304.7" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Desktop</text>
+<rect x="419.3" y="60" width="209.3" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="524.0" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">CLI</text>
+<rect x="638.7" y="60" width="209.3" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="743.3" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Public API</text>
+<rect x="32" y="128" width="4" height="52" rx="2" fill="#B79CFF"/>
+<text x="48" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">Control Plane</text>
+<rect x="200.0" y="128" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="277.2" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Tasks y contratos</text>
+<rect x="364.5" y="128" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="441.8" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Project Intelligence</text>
+<rect x="529.0" y="128" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="606.2" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Policy Engine</text>
+<rect x="693.5" y="128" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="770.8" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Workflow Runtime</text>
+<rect x="32" y="196" width="4" height="52" rx="2" fill="#F5B94A"/>
+<text x="48" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">AI Runtime</text>
+<rect x="200.0" y="196" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="277.2" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Modelos locales</text>
+<rect x="364.5" y="196" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="441.8" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">BYOK</text>
+<rect x="529.0" y="196" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="606.2" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Gestionados</text>
+<rect x="693.5" y="196" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="770.8" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Model routing</text>
+<rect x="32" y="264" width="4" height="52" rx="2" fill="#F2706B"/>
+<text x="48" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">Execution Plane</text>
+<rect x="200.0" y="264" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="277.2" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Runners</text>
+<rect x="364.5" y="264" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="441.8" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Sandbox</text>
+<rect x="529.0" y="264" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="606.2" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Tool Broker</text>
+<rect x="693.5" y="264" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="770.8" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Checkpoints</text>
+<rect x="32" y="332" width="4" height="52" rx="2" fill="#5EE08F"/>
+<text x="48" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">Verification</text>
+<rect x="200.0" y="332" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="277.2" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Análisis estático</text>
+<rect x="364.5" y="332" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="441.8" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Pruebas</text>
+<rect x="529.0" y="332" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="606.2" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Seguridad</text>
+<rect x="693.5" y="332" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="770.8" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Perfiles</text>
+<rect x="32" y="400" width="4" height="52" rx="2" fill="#8B95A7"/>
+<text x="48" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EAF0" text-anchor="start">Data &amp; Evidence</text>
+<rect x="200.0" y="400" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="277.2" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">State Store</text>
+<rect x="364.5" y="400" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="441.8" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Journal</text>
+<rect x="529.0" y="400" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="606.2" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Outbox</text>
+<rect x="693.5" y="400" width="154.5" height="52" rx="7" fill="#111722" stroke="#232B3A" stroke-width="1"/>
+<text x="770.8" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#E6EAF0" text-anchor="middle">Artifacts</text>
+<line x1="32" y1="474" x2="848" y2="474" stroke="#232B3A"/>
+<text x="32" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B95A7" text-anchor="start">Control Plane</text>
+<text x="32" y="522" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#B79CFF" text-anchor="start">coordina</text>
+<text x="195.2" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B95A7" text-anchor="start">Policy Engine</text>
+<text x="195.2" y="522" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#B79CFF" text-anchor="start">autoriza</text>
+<text x="358.4" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B95A7" text-anchor="start">Execution Plane</text>
+<text x="358.4" y="522" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#F2706B" text-anchor="start">ejecuta</text>
+<text x="521.6" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B95A7" text-anchor="start">Verification</text>
+<text x="521.6" y="522" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#5EE08F" text-anchor="start">comprueba</text>
+<text x="684.8" y="502" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8B95A7" text-anchor="start">Evidence &amp; Audit</text>
+<text x="684.8" y="522" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#8B95A7" text-anchor="start">conserva</text>
+</svg>
